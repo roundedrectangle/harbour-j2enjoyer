@@ -1,7 +1,7 @@
 Name:       harbour-j2enjoyer
 
 Summary:    An application for all Enjoyers!
-Version:    2.0
+Version:    2.0.1
 Release:    1
 License:    LICENSE
 BuildArch:  noarch
