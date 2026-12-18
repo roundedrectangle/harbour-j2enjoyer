@@ -6,12 +6,12 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="30"/>
         <source>Enjoyer!</source>
-        <translation type="unfinished"></translation>
+        <translation>Enjoyer!</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="56"/>
         <source>A helper application made by Enjoyers, for Enjoyers.</source>
-        <translation type="unfinished"></translation>
+        <translation>Un&apos;applicazione fatta dai fan, per i fan.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="64"/>
@@ -81,7 +81,7 @@
     <message>
         <location filename="../qml/pages/FirstPage.qml" line="54"/>
         <source>Enjoyer!</source>
-        <translation type="unfinished"></translation>
+        <translation>Enjoyer!</translation>
     </message>
     <message numerus="yes">
         <location filename="../qml/pages/FirstPage.qml" line="71"/>
@@ -155,7 +155,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="54"/>
         <source>Path to the Enjoyable</source>
-        <translation>Percordo dell&apos;Enjoyer</translation>
+        <translation>Percorso dell&apos;Enjoyer</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="59"/>
@@ -170,7 +170,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="67"/>
         <source>Jolla smartTab</source>
-        <translation type="unfinished"></translation>
+        <translation>Jolla SmartTab</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="76"/>
@@ -223,12 +223,12 @@
     <message>
         <location filename="../qml/harbour-j2enjoyer.qml" line="82"/>
         <source>Error %1 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Errore %1 (%2)</translation>
     </message>
     <message>
         <location filename="../qml/harbour-j2enjoyer.qml" line="87"/>
         <source>Unsupported page layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Layout pagina non supportato</translation>
     </message>
 </context>
 </TS>
