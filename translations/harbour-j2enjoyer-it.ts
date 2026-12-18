@@ -226,6 +226,11 @@
         <translation>Errore %1 (%2)</translation>
     </message>
     <message>
+        <location filename="../qml/harbour-j2enjoyer.qml" line="82"/>
+        <source>Too Many Requests</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../qml/harbour-j2enjoyer.qml" line="87"/>
         <source>Unsupported page layout</source>
         <translation>Layout pagina non supportato</translation>

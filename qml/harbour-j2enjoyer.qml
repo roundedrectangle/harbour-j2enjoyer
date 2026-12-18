@@ -79,7 +79,7 @@ ApplicationWindow {
                 var s = v.status
                 console.log("HTTP error", s, externalUrl)
                 console.log("Response:", s.response)
-                notifier.body = s === 429 ? qsTr("Error %1 (%2)").arg(s).arg("Too Many Requests") : qsTr("Error %1").arg(s)
+                notifier.body = s === 429 ? qsTr("Error %1 (%2)").arg(s).arg(qsTr("Too many requests, try again later")) : qsTr("Error %1").arg(s)
                 notifier.publish()
                 break
             case 'layoutError':

@@ -140,9 +140,9 @@
         <source>The product will only be produced if %n units are supported by %1</source>
         <comment>%1 is date</comment>
         <translation>
-            <numerusform>Продукт будет произведён если %n устройство будет спонсированы до %1.</numerusform>
-            <numerusform>Продукт будет произведён если %n устройства будут спонсированы до %1.</numerusform>
-            <numerusform>Продукт будет произведён если %n устройств будут спонсированы до %1.</numerusform>
+            <numerusform>Продукт будет произведён, если %n устройство будет спонсированы до %1.</numerusform>
+            <numerusform>Продукт будет произведён, если %n устройства будут спонсированы до %1.</numerusform>
+            <numerusform>Продукт будет произведён, если %n устройств будут спонсированы до %1.</numerusform>
         </translation>
     </message>
 </context>
@@ -230,6 +230,11 @@
         <location filename="../qml/harbour-j2enjoyer.qml" line="82"/>
         <source>Error %1 (%2)</source>
         <translation>Ошибка %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../qml/harbour-j2enjoyer.qml" line="82"/>
+        <source>Too Many Requests</source>
+        <translation>Слишком много запросов, попробуйте ещё раз позднее</translation>
     </message>
     <message>
         <location filename="../qml/harbour-j2enjoyer.qml" line="87"/>

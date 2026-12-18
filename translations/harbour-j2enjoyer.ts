@@ -186,5 +186,9 @@
         <source>Unsupported page layout</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Too Many Requests</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 </TS>
